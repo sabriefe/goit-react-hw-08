@@ -1,0 +1,26 @@
+.item {
+    border: 1px solid black;
+    display: flex;
+    box-sizing: border-box;
+    border-radius: 4px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px;
+    flex-basis: calc((100% - 3*12px)/4);
+}
+.textcon {
+    display: flex;
+    flex-direction: column;
+}
+.item button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: black;
+    color : white;
+}
+.textcon p {
+    display: flex;
+    gap : 8px;
+}

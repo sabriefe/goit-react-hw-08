@@ -1,0 +1,13 @@
+header {
+    display: flex;
+    gap  : 20px;
+    background-color: rgba(0, 0, 0, 0.704);
+    padding-left: 12px;
+}
+header a {
+    color : white;
+}
+
+.active {
+    color: aqua;
+}
